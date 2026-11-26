@@ -1,3 +1,9 @@
+## [1.3.10](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.9...v1.3.10) (2026-11-26)
+
+### :repeat: Chores
+
+* **deps:** update dependency opis/json-schema to ^2.6.3 ([88ce9d9](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/commit/88ce9d9f0838ed7451728fe3da40cc19bb12b8ab))
+
 ## [1.3.9](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.8...v1.3.9) (2026-11-20)
 
 ### :repeat: Chores
