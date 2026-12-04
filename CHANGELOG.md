@@ -1,3 +1,9 @@
+## [1.3.12](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.11...v1.3.12) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** update composer packages ([48996fc](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/commit/48996fc67d578e8f56856f0d79cf6e923ba9cd9c))
+
 ## [1.3.11](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.10...v1.3.11) (2026-12-04)
 
 ### :repeat: Chores
