@@ -1,3 +1,9 @@
+## [1.3.11](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.10...v1.3.11) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** allow PHPUnit 13 beside 11.5 ([ae72d47](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/commit/ae72d4728605b8b434e3cbe626788ce64f76de70))
+
 ## [1.3.10](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.9...v1.3.10) (2026-11-26)
 
 ### :repeat: Chores
