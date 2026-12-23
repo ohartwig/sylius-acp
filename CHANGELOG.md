@@ -1,3 +1,9 @@
+## [1.3.19](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.18...v1.3.19) (2026-12-23)
+
+### :bug: Fixes
+
+* require sylius/resource-bundle instead of sylius/resource ([5a8f78e](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/commit/5a8f78e59d02a17dd803ebc1bb537eac20fbbc93))
+
 ## [1.3.18](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.17...v1.3.18) (2026-12-23)
 
 ### :repeat: Chores
