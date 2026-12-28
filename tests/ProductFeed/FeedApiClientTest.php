@@ -280,6 +280,11 @@ final class FeedApiClientTest extends TestCase
         self::assertTrue((new FeedApiClient($http, 'https://agent.example', 't', '2026-04-17'))->isConfigured());
         self::assertFalse((new FeedApiClient($http, '  ', 't', '2026-04-17'))->isConfigured());
         self::assertFalse((new FeedApiClient($http, 'https://agent.example', '  ', '2026-04-17'))->isConfigured());
+
+        // %env(default::NAME)% resolves an unset variable to null: reported, not a TypeError.
+        self::assertSame('koh_acp.acp_feed.api.base_url is empty.', (new FeedApiClient($http, null, null, '2026-04-17'))->configurationProblem());
+        self::assertSame('koh_acp.acp_feed.api.bearer_token is empty.', (new FeedApiClient($http, 'https://agent.example', null, '2026-04-17'))->configurationProblem());
+        self::assertFalse((new FeedApiClient($http, null, null, '2026-04-17'))->isConfigured());
     }
 
     public function testNothingIsSentWhileUnconfigured(): void

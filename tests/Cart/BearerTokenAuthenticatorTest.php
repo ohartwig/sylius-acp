@@ -48,6 +48,12 @@ final class BearerTokenAuthenticatorTest extends TestCase
         $this->assertRejected(new BearerTokenAuthenticator(), 'Bearer anything');
     }
 
+    public function testAnUnsetEnvironmentVariableMeansNoKeyAndNoTypeError(): void
+    {
+        // %env(default::ACP_CART_TOKEN_HASHES)% with the variable unset.
+        $this->assertRejected(new BearerTokenAuthenticator(null), 'Bearer anything');
+    }
+
     private function assertRejected(BearerTokenAuthenticator $authenticator, ?string $header): void
     {
         try {

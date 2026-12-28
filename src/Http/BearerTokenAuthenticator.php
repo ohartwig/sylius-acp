@@ -28,11 +28,16 @@ final class BearerTokenAuthenticator
     private readonly array $digests;
 
     /**
-     * @param string $tokenHashes SHA-256 hex digests, separated by commas or whitespace
+     * Null is accepted and means no key: `%env(default::ACP_CART_TOKEN_HASHES)%`
+     * resolves an unset variable to null, and a string-only signature turned
+     * that into a TypeError, so every call to the switched-off cart routes
+     * answered 500 instead of the controller's 404.
+     *
+     * @param ?string $tokenHashes SHA-256 hex digests, separated by commas or whitespace
      */
-    public function __construct(string $tokenHashes = '')
+    public function __construct(?string $tokenHashes = '')
     {
-        $digests = preg_split('/[\s,]+/', strtolower($tokenHashes), -1, \PREG_SPLIT_NO_EMPTY);
+        $digests = preg_split('/[\s,]+/', strtolower($tokenHashes ?? ''), -1, \PREG_SPLIT_NO_EMPTY);
         $this->digests = false === $digests ? [] : $digests;
     }
 

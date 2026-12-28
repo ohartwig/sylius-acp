@@ -31,19 +31,29 @@ final class FeedApiClient
     /** @var \Closure(float): void */
     private readonly \Closure $sleep;
 
+    private readonly string $baseUrl;
+
+    private readonly string $bearerToken;
+
     /**
+     * $baseUrl and $bearerToken accept null: `%env(default::NAME)%` resolves
+     * an unset variable to null, and an unconfigured Feed API must report
+     * itself through configurationProblem(), not fail the container.
+     *
      * @param ?\Closure(float): void $sleep seconds; injectable so tests do not wait
      */
     public function __construct(
         private readonly HttpClientInterface $http,
-        private readonly string $baseUrl,
+        ?string $baseUrl,
         #[\SensitiveParameter]
-        private readonly string $bearerToken,
+        ?string $bearerToken,
         private readonly string $apiVersion,
         private readonly float $timeout = 30.0,
         private readonly int $maxAttempts = 3,
         ?\Closure $sleep = null,
     ) {
+        $this->baseUrl = $baseUrl ?? '';
+        $this->bearerToken = $bearerToken ?? '';
         $this->sleep = $sleep ?? static function (float $seconds): void {
             usleep((int) ($seconds * 1_000_000));
         };
