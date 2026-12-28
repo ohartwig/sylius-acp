@@ -1,3 +1,9 @@
+## [1.3.20](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.19...v1.3.20) (2026-12-28)
+
+### :bug: Fixes
+
+* an unset token variable no longer turns switched-off carts into a 500 ([93a2da8](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/commit/93a2da8f7fa4924f549484df3108e2cfdec1706e))
+
 ## [1.3.19](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-acp/compare/v1.3.18...v1.3.19) (2026-12-23)
 
 ### :bug: Fixes
